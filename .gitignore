@@ -48,3 +48,17 @@ frontend/.env.*.local
 # OS
 .DS_Store
 Thumbs.db
+# Keep safe env templates tracked
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Editor, logs, keys & local databases
+.vscode/
+.idea/
+*.log
+*.pem
+*.key
+*.db
+*.sqlite
+*.sqlite3
